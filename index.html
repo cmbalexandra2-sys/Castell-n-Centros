@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <title>Mapa Sanitari Castelló</title>
+  <meta name="viewport" content="width=1024" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/impress.js/0.5.3/impress-demo.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/impress.js/0.5.3/impress.min.js"></script>
+  <style>
+    .step {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      border-radius: 20px;
+      padding: 20px;
+      color: #fff;
+    }
+    .public { background: #2e8b57; } /* verde */
+    .privat { background: #1e90ff; } /* azul */
+    .aux { background: #f0ad4e; } /* amarillo */
+    .root { background: #4caf50; font-size: 28px; }
+    .centered { display: flex; justify-content: center; align-items: center; height: 100%; }
+  </style>
+</head>
+<body>
+<div id="impress">
+  <!-- Nodo central -->
+  <div id="root" class="step root" data-x="0" data-y="0" data-scale="2">
+    Empreses Sanitàries Castelló
+  </div>
+  <!-- Hospitals públics -->
+  <div id="publics" class="step public" data-x="-1000" data-y="0" data-scale="1.5">
+    <h2>Hospitals Públics</h2>
+    <ul>
+      <li>Hospital General Universitari de Castelló</li>
+      <li>Hospital Provincial de Castelló</li>
+    </ul>
+  </div>
+  <!-- Hospitals privats -->
+  <div id="privats" class="step privat" data-x="1000" data-y="0" data-scale="1.5">
+    <h2>Hospitals Privats</h2>
+    <ul>
+      <li>Vithas Castelló</li>
+      <li>Ascires Castelló</li>
+      <li>Analiza Castelló (Laboratori d'Anàlisi Clínics)</li>
+    </ul>
+  </div>
+  <!-- Empreses auxiliars -->
+  <div id="auxiliars" class="step aux" data-x="0" data-y="1000" data-scale="1.5">
+    <h2>Empreses Auxiliars</h2>
+    <ul>
+      <li>Ambulàncies CSA</li>
+      <li>SERSAN Mediterráneo</li>
+    </ul>
+  </div>
+</div>
+<script>
+  impress().init();
+</script>
+</body>
+</html>
